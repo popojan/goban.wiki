@@ -19,6 +19,7 @@ Brief description of current "hidden" controls:
 | **Q** | new game 9x9 |
 | **W** | new game 13x13 |
 | **E** | new game 19x19 |
+| **U** | undo last move |
 
 ## Engines
 GTP engines are configured in `config/engines.enabled` folder. Every file in this folder describes an engine that will be loaded. Misconfigured engine can easily crash the program, at the moment. Also playing an unsupported board size can cause strange behaviour.
